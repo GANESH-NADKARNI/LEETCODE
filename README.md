@@ -790,6 +790,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3794-reverse-string-prefix) |
 | [3813-vowel-consonant-score](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3813-vowel-consonant-score) |
 | [3838-weighted-word-mapping](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3838-weighted-word-mapping) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3941-password-strength) |
 ## Counting
 |  |
@@ -1105,6 +1106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3794-reverse-string-prefix](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3794-reverse-string-prefix) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
