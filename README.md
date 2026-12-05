@@ -924,6 +924,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1484-group-sold-products-by-the-date](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1484-group-sold-products-by-the-date) |
 | [1587-bank-account-summary-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1587-bank-account-summary-ii) |
 | [1683-invalid-tweets](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1683-invalid-tweets) |
+| [1693-daily-leads-and-partners](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1693-daily-leads-and-partners) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
 | [1907-count-salary-categories](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1907-count-salary-categories) |
