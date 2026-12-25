@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0938-range-sum-of-bst) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1026-maximum-difference-between-node-and-ancestor) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0537-complex-number-multiplication](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0537-complex-number-multiplication) |
 | [0593-valid-square](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0593-valid-square) |
 | [0628-maximum-product-of-three-numbers](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0728-self-dividing-numbers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
 | [0836-rectangle-overlap](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0836-rectangle-overlap) |
@@ -1168,6 +1170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0464-can-i-win](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0464-can-i-win) |
+| [0672-bulb-switcher-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0693-binary-number-with-alternating-bits) |
 | [0779-k-th-symbol-in-grammar](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
 | [0784-letter-case-permutation](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0784-letter-case-permutation) |
@@ -1402,6 +1405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0226-invert-binary-tree) |
 | [0513-find-bottom-left-tree-value](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0513-find-bottom-left-tree-value) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1302-deepest-leaves-sum](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/1302-deepest-leaves-sum) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/GANESH-NADKARNI/LEETCODE/tree/master/2685-count-the-number-of-complete-components) |
